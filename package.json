@@ -1,0 +1,15 @@
+{
+  "name": "mylog",
+  "version": "1.0.0",
+  "description": "message logger...",
+  "license": "ISC",
+  "author": "itchybuttocks",
+  "type": "module",
+  "main": "MyLog.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "date-and-time": "^4.9.0"
+  }
+}
